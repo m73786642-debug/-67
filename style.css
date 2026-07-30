@@ -1,0 +1,75 @@
+:root {
+    --main-color: #f7931a; /* لون البيتكوين */
+    --bg-dark: #121212;
+    --card-bg: #1e1e1e;
+    --text-white: #ffffff;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: #000;
+}
+
+nav ul { list-style: none; display: flex; }
+nav ul li { margin-right: 20px; }
+nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+
+.container { padding: 50px 10%; }
+
+header h1 span { color: var(--main-color); }
+
+/* تصميم بطاقة السعر */
+.crypto-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid var(--main-color);
+    display: inline-block;
+    margin: 40px 0;
+    box-shadow: 0 10px 30px rgba(247, 147, 26, 0.2);
+}
+
+.price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #00ff88;
+}
+
+/* شبكة المنصات */
+.platforms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.platform {
+    background: #252525;
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.platform:hover { transform: translateY(-10px); }
+
+.buy-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--main-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+}
